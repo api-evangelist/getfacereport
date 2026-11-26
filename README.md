@@ -66,7 +66,7 @@
 
 Get Face Report offers on‑device facial analysis that scans a photo to evaluate proportions, symmetry and shape, then generates a personal style plan. Users can start with a free scan, explore detailed reports on face shape, symmetry, golden ratio, and receive hairstyle recommendations. The service emphasizes privacy by performing analysis locally in the browser and does not store images. Pricing includes a free tier and paid plans for deeper AI‑driven reports.
 
-**Areas:** facial analysis · AI styling · personal reports
+**Areas:** facial analysis · AI styling · personal reports · on-device · privacy
 
 ## Get Face Report on APIs.io
 
@@ -80,19 +80,20 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Getfacereport Domain Security](https://apis.io/security/getfacereport/getfacereport-domain-security/)
+- [Get Face Report Domain Security](https://apis.io/security/getfacereport/getfacereport-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Getfacereport Plans Pricing](https://apis.io/plans/getfacereport/getfacereport-plans-pricing/)
+- [Get Face Report Plans Pricing](https://apis.io/plans/getfacereport/getfacereport-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://getfacereport.com/)
+- [Documentation](https://getfacereport.com/guide)
 - [Pricing](https://getfacereport.com/pricing)
 - [Terms of service](https://getfacereport.com/terms)
 - [Privacy policy](https://getfacereport.com/privacy)
@@ -100,16 +101,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 14.5** — emerging · rubric 0.27.0 · scored 2026-11-08
+**Kin Score 14.4** — emerging · rubric 0.28.0 · scored 2026-11-25
 
 | Facet | Score |
 |---|---|
-| Discoverability | 39.3 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 50.5 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 40.9 |
 
 **Agent readiness 3.1** — human-only
 
@@ -138,7 +139,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/getfacereport/](https://apis.io/providers/getfacereport/).
 
